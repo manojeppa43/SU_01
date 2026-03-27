@@ -1,0 +1,7 @@
+torch
+numpy
+matplotlib
+torchaudio
+torchcodec
+scikit-learn
+tqdm

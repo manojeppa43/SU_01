@@ -1,0 +1,3 @@
+Baseline: Final Accuracy: 0.5635, Final EER: 0.0086
+DRL Model: Final Accuracy: 0.5485, Final EER: 0.0010
+Improved DRL Model: Final Accuracy: 0.5250, Final EER: 0.1098

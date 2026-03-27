@@ -1,0 +1,15 @@
+torch
+numpy
+pandas
+pathlib
+librosa
+kagglehub
+warnings
+tqdm
+matplotlib
+torchaudio
+torchcodec
+scikit-learn
+soundfile
+transformers
+Ipython
